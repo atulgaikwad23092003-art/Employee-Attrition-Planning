@@ -1,5 +1,5 @@
-# Employee Attrition Problem Definition and Planning
 
+<<<<<<< HEAD
 ## Project Overview
 
 This project focuses on understanding employee attrition using HR analytics. It covers business understanding, dataset understanding, problem formulation, basic exploratory data analysis and project planning.
@@ -46,3 +46,5 @@ IBM HR Analytics Employee Attrition Dataset.
 ## Author
 
 Atul Gaikwad
+=======
+>>>>>>> 524e59210189977e1c836f7ef2f6a728ac763369
