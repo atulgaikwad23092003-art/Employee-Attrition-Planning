@@ -45,4 +45,4 @@ IBM HR Analytics Employee Attrition Dataset.
 
 ## Author
 
-Employee Attrition Assignment
+Atul Gaikwad
